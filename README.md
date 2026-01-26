@@ -63,3 +63,7 @@ Bot ini dirancang sebagai **asisten trading pribadi** dengan fitur cek harga, gr
 | `/laporan <kode>` | Laporan teknikal lengkap |
 
 Contoh:
+/harga BBCA
+/grafik BBCA
+/monitor BBCA
+
