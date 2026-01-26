@@ -1,0 +1,13 @@
+
+---
+
+## 📦 `requirements.txt`
+
+```txt
+python-telegram-bot>=20.0
+yfinance
+pandas
+numpy
+matplotlib
+nest_asyncio
+requests
