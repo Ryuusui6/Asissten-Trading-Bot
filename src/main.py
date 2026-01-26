@@ -1,7 +1,7 @@
 # ============================================================
 # TELEGRAM BOT SAHAM IDX – STABLE VERSION
 # Author: Ryuu
-# Assistant: Nia 🤍
+# Assistant: Nia
 # ============================================================
 
 # ====== DEPENDENSI (JALANKAN SEKALI JIKA BELUM) ======
