@@ -6,3 +6,5 @@ dan terus berevolusi berdasarkan eksperimen teknikal serta simulasi penggunaan h
 
 📄 Detail proses pengembangan, arsitektur, dan roadmap:
 ➡️ lihat folder `/docs`
+https://github.com/Ryuusui6/Asissten-Trading-Bot/tree/main/docs
+
